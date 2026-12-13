@@ -26,5 +26,9 @@ dan AUTO_INCREMENT.
 10. Di phpMyAdmin saya buka menu Databases, mengisi nama db_pwd_2611500053 dengan
 collation bawaan, lalu klik Create.
 Hasil pengecekan: basis data db_pwd_2611500053 muncul di daftar database.
-11. 
+11. Saya memilih database db_pwd_2611500053, mengisi nama tabel tbl_kontak_2611500053
+dengan jumlah kolom 9, lalu klik Create.
+Hasil pengecekan: formulir pembuatan tabel muncul dengan nama tabel yang benar
+dan 9 baris kolom.
+
 
