@@ -13,4 +13,8 @@ tanggal, jenis_pesan, minat, prodi, dan pesan. Data profil (NIM, nama
 mahasiswa, program studi di bagian profil) tidak disimpan karena bukan
 bagian dari formulir.
 Hasil pengecekan: di formulir Kontak tidak ada input untuk data profil.
+5. Checkbox minat memakai name="minat[]" dengan nilai HTML dan CSS, jadi pilihannya
+bisa lebih dari satu. Karena tabelnya cuma satu, pilihan itu disimpan di satu
+kolom minat sebagai teks dipisah koma, contohnya "HTML, CSS".
+Hasil pengecekan: kedua checkbox sudah sesuai.
 
