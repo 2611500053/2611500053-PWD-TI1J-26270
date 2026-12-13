@@ -35,4 +35,7 @@ nama, email, semester, tanggal, jenis_pesan, minat, prodi, dan pesan dengan
 tipe dan panjang sesuai rancangan D.4. Setelah itu klik Save.
 Hasil pengecekan: tabel berhasil dibuat dengan 9 kolom, dan id berstatus
 PRIMARY KEY dengan AUTO_INCREMENT
+12. Hasil pengecekan: nama database, nama tabel, dan 9 kolom di perintah SQL
+sama dengan yang saya buat.
+
 
