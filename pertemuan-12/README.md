@@ -5,3 +5,5 @@
 3. melakukan dan memeriksa kesiapan basis data dan tabel kontak P12 dan semua aman
 4. mengaktifkan session pada halaman utama P12
 5. menambahkan pemeriksaan metode POST pada P12
+6. aya mengetes dengan menampilkan nilai nama sementara, dan
+hasilnya muncul rapi tanpa spasi di awal dan akhir. Baris tes itu sudah saya hapus.
