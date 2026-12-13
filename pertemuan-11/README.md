@@ -9,3 +9,4 @@ kontak tampil di Browse.
 yang dibuat di P10.
 6. Hasil pengecekan: pemanggilan mysqli_report ditulis setelah parameter koneksi
 dan nama fungsinya sudah benar
+7. Hasil pengecekan: urutan kode sudah sesuai (parameter, mysqli_report, mysqli_connect, lalu if).
