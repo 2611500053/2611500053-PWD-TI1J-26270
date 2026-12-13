@@ -20,3 +20,6 @@ Hasil pengecekan: kedua checkbox sudah sesuai.
 6. Hasil pengecekan: penulisan nama sudah sesuai pola.
 7. Hasil pengecekan: nama kolom sudah sama dengan atribut name di formulir, dan
 ukuran tipe datanya sesuai batas input (nama 50 karakter, pesan 300 karakter).
+8. Hasil pengecekan: id sudah ada di rancangan dengan tipe INT, PRIMARY KEY,
+dan AUTO_INCREMENT.
+
