@@ -1,3 +1,5 @@
+## pertemuan-11
+
 1. menyalin artefak pertemuan-10 ke pertemuan-11 sebagai baseline
 2. Hasil pengecekan: aplikasi P11 bisa dibuka di localhost/pwd/.../pertemuan-11.
 3. Hasil pengecekan: database dan tabel tersedia, 9 kolom sesuai, dan data
@@ -5,3 +7,5 @@ kontak tampil di Browse.
 4. menambahkan berkas koneksi.php ke pertemuan 11
 5. Hasil pengecekan: keempat parameter sudah benar dan nama database sama dengan
 yang dibuat di P10.
+6. Hasil pengecekan: pemanggilan mysqli_report ditulis setelah parameter koneksi
+dan nama fungsinya sudah benar
