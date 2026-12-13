@@ -36,3 +36,5 @@ phpMyAdmin (muncul pesan data kosong), lalu memasukkan data awal lagi lewat tab 
 
 Hasil pengecekan: data dari basis data tampil di halaman, pesan data kosong muncul
 saat tabel dikosongkan, dan data kembali tampil setelah diisi lagi.
+19. Hasil pengecekan: di berkas SQL ada CREATE TABLE untuk tbl_kontak_2611500053 dan
+INSERT INTO yang memuat data kontak.
