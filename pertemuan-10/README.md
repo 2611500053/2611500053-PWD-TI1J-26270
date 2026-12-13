@@ -18,4 +18,5 @@ bisa lebih dari satu. Karena tabelnya cuma satu, pilihan itu disimpan di satu
 kolom minat sebagai teks dipisah koma, contohnya "HTML, CSS".
 Hasil pengecekan: kedua checkbox sudah sesuai.
 6. Hasil pengecekan: penulisan nama sudah sesuai pola.
-
+7. Hasil pengecekan: nama kolom sudah sama dengan atribut name di formulir, dan
+ukuran tipe datanya sesuai batas input (nama 50 karakter, pesan 300 karakter).
