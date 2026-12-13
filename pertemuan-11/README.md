@@ -18,3 +18,4 @@ ketik pada nama berkas.
 11. Hasil pengecekan: index.php memuat koneksi.php di bagian atas, dan pengecekan
 kegagalan koneksi tetap ada di koneksi.php.
 12. Hasil pengecekan: halaman utama tampil tanpa pesan "Koneksi ke basis data gagal.
+13. Hasil pengecekan: nama tabel sudah sesuai dengan yang ada di phpMyAdmin.
