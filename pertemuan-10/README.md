@@ -54,3 +54,8 @@ perintahnya berhasil dijalankan
 lalu memindahkan file hasilnya, db_pwd_2611500053.sql, ke folder pertemuan-10.
 Hasil pengecekan: file db_pwd_2611500053.sql berhasil diunduh dan sudah ada
 di folder pertemuan-10.
+19. Saya membuka db_pwd_2611500053.sql di VS Code. Di dalamnya ada CREATE TABLE untuk
+tbl_kontak_2611500053 dengan 9 kolom, dan INSERT INTO yang berisi data awal.
+
+Hasil pengecekan: nama tabel, kolom, dan data di file sama dengan yang saya
+buat di phpMyAdmin.
