@@ -30,5 +30,9 @@ Hasil pengecekan: basis data db_pwd_2611500053 muncul di daftar database.
 dengan jumlah kolom 9, lalu klik Create.
 Hasil pengecekan: formulir pembuatan tabel muncul dengan nama tabel yang benar
 dan 9 baris kolom.
-
+12. Saya mengisi 9 kolom sesuai rancangan: id (INT, PRIMARY, A_I dicentang), lalu
+nama, email, semester, tanggal, jenis_pesan, minat, prodi, dan pesan dengan
+tipe dan panjang sesuai rancangan D.4. Setelah itu klik Save.
+Hasil pengecekan: tabel berhasil dibuat dengan 9 kolom, dan id berstatus
+PRIMARY KEY dengan AUTO_INCREMENT
 
