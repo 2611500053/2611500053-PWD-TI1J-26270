@@ -1,3 +1,4 @@
 1. menyalin artefak pertemuan - 11 ke pertemuan - 12 sebagai baseline
 2. menyiapkan direktori dan lingkungan pengembangan pertemuan - 12
 3. melakukan dan memeriksa kesiapan basis data dan tabel kontak P12 dan semua aman
+4. mengaktifkan session pada halaman utama P12
