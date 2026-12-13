@@ -26,3 +26,13 @@ setelah nama tabel dikembalikan.
 16. Hasil pengecekan: kodenya sudah ditulis setelah pengecekan kueri
 17. Hasil pengecekan: larik $dataKontak berisi [isi jumlah barisnya] data, dan tiap
 baris punya 9 kunci sesuai nama kolom tabel.
+18. Di index.php saya mengganti bagian hasil kontak yang memakai session dengan
+perulangan foreach terhadap $dataKontak. Setiap atribut ditampilkan dengan
+bersihkan() supaya keluaran HTML aman, dan pesan memakai nl2br(). Kalau
+$dataKontak kosong, ditampilkan "Belum ada data kontak yang tersimpan."
+
+Saya menguji dengan data dari tabel (data tampil), lalu mengosongkan tabel lewat
+phpMyAdmin (muncul pesan data kosong), lalu memasukkan data awal lagi lewat tab SQL.
+
+Hasil pengecekan: data dari basis data tampil di halaman, pesan data kosong muncul
+saat tabel dikosongkan, dan data kembali tampil setelah diisi lagi.
