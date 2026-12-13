@@ -13,3 +13,5 @@ dan nama fungsinya sudah benar
 8. Hasil pengecekan: di browser muncul tulisan "Koneksi ke basis data berhasil.
 9. Hasil pengecekan: pesan gagal muncul sesuai kode, dan setelah database dikembalikan
 pesan itu tidak muncul lagi
+10. Hasil pengecekan: kedua berkas dimuat dengan require_once dan tidak ada salah
+ketik pada nama berkas.
