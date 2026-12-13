@@ -17,4 +17,5 @@ Hasil pengecekan: di formulir Kontak tidak ada input untuk data profil.
 bisa lebih dari satu. Karena tabelnya cuma satu, pilihan itu disimpan di satu
 kolom minat sebagai teks dipisah koma, contohnya "HTML, CSS".
 Hasil pengecekan: kedua checkbox sudah sesuai.
+6. Hasil pengecekan: penulisan nama sudah sesuai pola.
 
