@@ -19,3 +19,5 @@ ketik pada nama berkas.
 kegagalan koneksi tetap ada di koneksi.php.
 12. Hasil pengecekan: halaman utama tampil tanpa pesan "Koneksi ke basis data gagal.
 13. Hasil pengecekan: nama tabel sudah sesuai dengan yang ada di phpMyAdmin.
+14. Hasil pengecekan: mysqli_query memakai $koneksi dari koneksi.php dan $sql
+yang sudah ditentukan sebelumnya.
