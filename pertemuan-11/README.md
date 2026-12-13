@@ -3,3 +3,5 @@
 3. Hasil pengecekan: database dan tabel tersedia, 9 kolom sesuai, dan data
 kontak tampil di Browse.
 4. menambahkan berkas koneksi.php ke pertemuan 11
+5. Hasil pengecekan: keempat parameter sudah benar dan nama database sama dengan
+yang dibuat di P10.
