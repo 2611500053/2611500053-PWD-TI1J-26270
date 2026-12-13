@@ -23,3 +23,4 @@ kegagalan koneksi tetap ada di koneksi.php.
 yang sudah ditentukan sebelumnya.
 15. Hasil pengecekan: pesan gagal muncul saat tabel salah, dan halaman normal lagi
 setelah nama tabel dikembalikan.
+16. Hasil pengecekan: kodenya sudah ditulis setelah pengecekan kueri
