@@ -8,3 +8,5 @@
 6. saya mengetes dengan menampilkan nilai nama sementara, dan
 hasilnya muncul rapi tanpa spasi di awal dan akhir. Baris tes itu sudah saya hapus.
 7. mengolah dan memvalidasi pilihan checkbox P12
+8. data valid menghasilkan 0 kesalahan, nama pendek menghasilkan pesan nama, email tanpa @ menghasilkan
+pesan email, dan seterusnya
