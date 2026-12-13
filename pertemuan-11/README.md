@@ -2,3 +2,4 @@
 2. Hasil pengecekan: aplikasi P11 bisa dibuka di localhost/pwd/.../pertemuan-11.
 3. Hasil pengecekan: database dan tabel tersedia, 9 kolom sesuai, dan data
 kontak tampil di Browse.
+4. menambahkan berkas koneksi.php ke pertemuan 11
