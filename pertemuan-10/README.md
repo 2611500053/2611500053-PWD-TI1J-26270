@@ -45,3 +45,5 @@ Hasil pengecekan: struktur tabel sesuai rancangan, tidak ada yang perlu diperbai
 tanggal 2026-12-13, jenis_pesan saran, minat "HTML, CSS", prodi TI, dan pesan
 "bismillah ipk 4"
 Hasil pengecekan: data berhasil masuk tanpa error dan id terbentuk otomatis
+15. Hasil pengecekan: nama tabel, daftar kolom, dan jumlah nilainya sesuai, dan
+perintahnya berhasil dijalankan (1 row inserted).
