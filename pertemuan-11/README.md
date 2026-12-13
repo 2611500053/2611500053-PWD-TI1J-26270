@@ -21,3 +21,5 @@ kegagalan koneksi tetap ada di koneksi.php.
 13. Hasil pengecekan: nama tabel sudah sesuai dengan yang ada di phpMyAdmin.
 14. Hasil pengecekan: mysqli_query memakai $koneksi dari koneksi.php dan $sql
 yang sudah ditentukan sebelumnya.
+15. Hasil pengecekan: pesan gagal muncul saat tabel salah, dan halaman normal lagi
+setelah nama tabel dikembalikan.
