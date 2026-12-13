@@ -15,3 +15,5 @@ dan nama fungsinya sudah benar
 pesan itu tidak muncul lagi
 10. Hasil pengecekan: kedua berkas dimuat dengan require_once dan tidak ada salah
 ketik pada nama berkas.
+11. Hasil pengecekan: index.php memuat koneksi.php di bagian atas, dan pengecekan
+kegagalan koneksi tetap ada di koneksi.php.
