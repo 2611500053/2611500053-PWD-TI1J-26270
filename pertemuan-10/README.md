@@ -41,4 +41,7 @@ sama dengan yang saya buat.
 9 kolom, tipe dan panjangnya sesuai rancangan, dan id berstatus PRIMARY KEY
 dengan AUTO_INCREMENT.
 Hasil pengecekan: struktur tabel sesuai rancangan, tidak ada yang perlu diperbaiki.
-
+14. Data yang dimasukkan: nama Isma Fitri Indriani, email 2611500053@mahasiswa.atmaluhur.ac.id, semester 1,
+tanggal 2026-12-13, jenis_pesan saran, minat "HTML, CSS", prodi TI, dan pesan
+"bismillah ipk 4"
+Hasil pengecekan: data berhasil masuk tanpa error dan id terbentuk otomatis
