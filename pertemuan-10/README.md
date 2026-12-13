@@ -8,4 +8,9 @@ catatan kendala: MySQL 8.4.3 sempat gagal start, lalu diganti ke versi 8.0.30
 nama (text), email (email), semester (number), tanggal (date),
 jenis_pesan (radio), minat[] (checkbox), prodi (select), dan pesan (textarea).
 Hasil pengecekan: semua atribut name di kode sudah sesuai
+4. Yang disimpan hanya 8 data dari formulir Kontak: nama, email, semester,
+tanggal, jenis_pesan, minat, prodi, dan pesan. Data profil (NIM, nama
+mahasiswa, program studi di bagian profil) tidak disimpan karena bukan
+bagian dari formulir.
+Hasil pengecekan: di formulir Kontak tidak ada input untuk data profil.
 
