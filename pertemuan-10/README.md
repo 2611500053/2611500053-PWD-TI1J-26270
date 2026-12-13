@@ -37,5 +37,8 @@ Hasil pengecekan: tabel berhasil dibuat dengan 9 kolom, dan id berstatus
 PRIMARY KEY dengan AUTO_INCREMENT
 12. Hasil pengecekan: nama database, nama tabel, dan 9 kolom di perintah SQL
 sama dengan yang saya buat.
-
+13. Saya memeriksa tabel lewat tab Structure dan perintah DESCRIBE. Hasilnya ada
+9 kolom, tipe dan panjangnya sesuai rancangan, dan id berstatus PRIMARY KEY
+dengan AUTO_INCREMENT.
+Hasil pengecekan: struktur tabel sesuai rancangan, tidak ada yang perlu diperbaiki.
 
