@@ -10,4 +10,6 @@ yang dibuat di P10.
 6. Hasil pengecekan: pemanggilan mysqli_report ditulis setelah parameter koneksi
 dan nama fungsinya sudah benar
 7. Hasil pengecekan: urutan kode sudah sesuai (parameter, mysqli_report, mysqli_connect, lalu if).
-8. Hasil pengecekan: di browser muncul tulisan "Koneksi ke basis data berhasil."
+8. Hasil pengecekan: di browser muncul tulisan "Koneksi ke basis data berhasil.
+9. Hasil pengecekan: pesan gagal muncul sesuai kode, dan setelah database dikembalikan
+pesan itu tidak muncul lagi
