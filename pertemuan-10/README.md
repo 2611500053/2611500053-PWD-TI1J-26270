@@ -49,3 +49,4 @@ Hasil pengecekan: data berhasil masuk tanpa error dan id terbentuk otomatis
 perintahnya berhasil dijalankan (1 row inserted).
 16. Hasil pengecekan: nama tabel, daftar kolom, dan jumlah nilainya sesuai, dan
 perintahnya berhasil dijalankan
+17. Hasil pengecekan: database yang dipilih benar, metodenya Quick, dan formatnya SQL.
