@@ -50,3 +50,7 @@ perintahnya berhasil dijalankan (1 row inserted).
 16. Hasil pengecekan: nama tabel, daftar kolom, dan jumlah nilainya sesuai, dan
 perintahnya berhasil dijalankan
 17. Hasil pengecekan: database yang dipilih benar, metodenya Quick, dan formatnya SQL.
+18. Saya mengekspor database db_pwd_2611500053 dengan metode Quick dan format SQL,
+lalu memindahkan file hasilnya, db_pwd_2611500053.sql, ke folder pertemuan-10.
+Hasil pengecekan: file db_pwd_2611500053.sql berhasil diunduh dan sudah ada
+di folder pertemuan-10.
