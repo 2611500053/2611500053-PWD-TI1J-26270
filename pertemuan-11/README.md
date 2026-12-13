@@ -24,3 +24,5 @@ yang sudah ditentukan sebelumnya.
 15. Hasil pengecekan: pesan gagal muncul saat tabel salah, dan halaman normal lagi
 setelah nama tabel dikembalikan.
 16. Hasil pengecekan: kodenya sudah ditulis setelah pengecekan kueri
+17. Hasil pengecekan: larik $dataKontak berisi [isi jumlah barisnya] data, dan tiap
+baris punya 9 kunci sesuai nama kolom tabel.
