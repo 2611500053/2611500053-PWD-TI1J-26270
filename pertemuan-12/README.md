@@ -10,3 +10,5 @@ hasilnya muncul rapi tanpa spasi di awal dan akhir. Baris tes itu sudah saya hap
 7. mengolah dan memvalidasi pilihan checkbox P12
 8. data valid menghasilkan 0 kesalahan, nama pendek menghasilkan pesan nama, email tanpa @ menghasilkan
 pesan email, dan seterusnya
+9. nama tabel sesuai dengan phpMyAdmin, dan jumlah kolom sama
+dengan jumlah placeholder, yaitu 8.

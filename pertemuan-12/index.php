@@ -123,6 +123,11 @@ $errors[] = "Pesan harus diisi dan maksimal 300 karakter.";
 		"pesan"        => $pesan,
 	];
 
+	$sqlInsert = "INSERT INTO tbl_kontak_nim 
+              (nama, email, semester, tanggal, jenis_pesan, minat, prodi, pesan) 
+              VALUES (?, ?, ?, ?, ?, ?, ?, ?)"; 
+
+
 	// PRG: mengarahkan kembali ke halaman sebelum menghasilkan keluaran HTML.
 	header("Location: index.php#contact");
 	exit;
