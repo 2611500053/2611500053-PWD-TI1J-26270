@@ -31,16 +31,14 @@ Catatan: kolom "Hasil pengecekan" diisi setelah benar-benar dicek di localhost.
 
 | No | Skenario | URL | Hasil yang diharapkan | Hasil pengecekan |
 |----|----------|-----|-----------------------|------------------|
-| 1 | Tautan Edit muncul | `index.php` | Setiap data punya tautan Edit | (isi setelah dicek) |
-| 2 | ID valid | `index.php?id=1` | Formulir terisi data ID 1, pesan "Data berhasil ditemukan." | (isi setelah dicek) |
-| 3 | Checkbox minat | `index.php?id=1` | HTML dan CSS tercentang sesuai data | (isi setelah dicek) |
-| 4 | ID tidak ada | `index.php?id=9999` | Pesan "Data dengan ID tersebut tidak ditemukan." | (isi setelah dicek) |
-| 5 | ID bukan angka | `index.php?id=abc` | Pesan "ID data tidak valid." | (isi setelah dicek) |
-| 6 | ID nol/negatif | `index.php?id=0` | Pesan "ID data tidak valid." | (isi setelah dicek) |
+| 1 | Tautan Edit muncul | `index.php` | Setiap data punya tautan Edit | Setiap data di daftar punya tautan Edit |
+| 2 | ID valid | `index.php?id=1` | Formulir terisi data ID 1, pesan "Data berhasil ditemukan." | Formulir terisi data ID 1 dan muncul pesan "Data berhasil ditemukan." |
+| 3 | Checkbox minat | `index.php?id=1` | HTML dan CSS tercentang sesuai data | Checkbox HTML dan CSS tercentang sesuai data di database. |
+| 4 | ID tidak ada | `index.php?id=9999` | Pesan "Data dengan ID tersebut tidak ditemukan." | Muncul pesan "Data dengan ID tersebut tidak ditemukan." |
+| 5 | ID bukan angka | `index.php?id=abc` | Pesan "ID data tidak valid." | Muncul pesan "ID data tidak valid." |
+| 6 | ID nol/negatif | `index.php?id=0` | Pesan "ID data tidak valid." | Formulir edit tidak terkirim, dan tombol Kirim tidak ada. |
 | 7 | Kirim formulir edit | klik di mode edit | Tidak ada pengiriman, tombol Kirim tidak ada | (isi setelah dicek) |
-| 8 | Mode tambah (P12) | `index.php` | Tambah data tetap berjalan | (isi setelah dicek) |
-
-Kendala: (isi jika ada)
+| 8 | Mode tambah (P12) | `index.php` | Tambah data tetap berjalan | Data baru masuk lewat formulir tambah seperti biasa. |
 
 ## Berkas SQL
 
