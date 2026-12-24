@@ -335,7 +335,7 @@ $minatForm = ($recordDitemukan && !$hasOldInput)
 : ($oldInput["minat"] ?? []);
 // P6
 $nim = "2611500053";
-$namaMahasiswa = "ISMA FITRI IDRIANI";
+$namaMahasiswa = "ISMA FITRI INDRIANI";
 $programStudi = "TI";
 $tahunAkademik = "2026/2027";
 $semester = 1;
